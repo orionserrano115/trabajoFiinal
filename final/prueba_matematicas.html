@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba de Matemáticas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="contenedor-principal">
+        <h1 class="titulo-prueba">Prueba de Matemáticas</h1>
+
+        <form id="pruebaForm">
+            
+            <div class="pregunta-item">
+                <p>1. ¿Cuánto es 7 + 5?</p>
+                <label><input type="radio" name="pregunta1" value="10"> 10</label>
+                <label><input type="radio" name="pregunta1" value="12"> 12</label>
+                <label><input type="radio" name="pregunta1" value="14"> 14</label>
+            </div>
+
+            <div class="pregunta-item">
+                <p>2. ¿Cuál es la raíz cuadrada de 81?</p>
+                <label><input type="radio" name="pregunta2" value="7"> 7</label>
+                <label><input type="radio" name="pregunta2" value="9"> 9</label>
+                <label><input type="radio" name="pregunta2" value="8"> 8</label>
+            </div>
+
+            <div class="pregunta-item">
+                <p>3. ¿Cuál es el resultado de 15/3?</p>
+                <label><input type="radio" name="pregunta3" value="5"> 5</label>
+                <label><input type="radio" name="pregunta3" value="6"> 6</label>
+                <label><input type="radio" name="pregunta3" value="4"> 4</label>
+            </div>
+
+            <div class="pregunta-item">
+                <p>4. ¿Qué tipo de triángulo tiene todos sus lados iguales?</p>
+                <label><input type="radio" name="pregunta4" value="equilatero"> Equilátero</label>
+                <label><input type="radio" name="pregunta4" value="isosceles"> Isósceles</label>
+                <label><input type="radio" name="pregunta4" value="escaleno"> Escaleno</label>
+            </div>
+
+            <div class="pregunta-item">
+                <p>5. ¿Cuál es el valor de x si 2x+3=11?</p>
+                <label><input type="radio" name="pregunta5" value="3"> 3</label>
+                <label><input type="radio" name="pregunta5" value="4"> 4</label>
+                <label><input type="radio" name="pregunta5" value="5"> 5</label>
+            </div>
+
+            <button type="button" class="boton-principal" onclick="calificarPrueba(respuestasMatematicas)">Calificar</button>
+
+            <p id="resultadoCalificacion" class="resultado" style="display: none;"></p>
+        </form>
+
+        <a href="index.html" class="boton-principal" style="margin-top: 20px;">Volver al Menú</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

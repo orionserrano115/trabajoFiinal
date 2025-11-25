@@ -1,0 +1,115 @@
+/* ==================================== */
+/* 1. Estilos Generales y Contenedor Principal */
+/* ==================================== */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.contenedor-principal {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 450px; /* Ancho un poco mayor para mejor visualización */
+    text-align: center;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* ==================================== */
+/* 2. Estilos para Input y Botones */
+/* ==================================== */
+
+input[type="number"], input[type="text"] {
+    width: calc(100% - 22px); 
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; 
+}
+
+.boton-principal {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    margin-bottom: 10px;
+    text-decoration: none;
+    display: block;
+    box-sizing: border-box;
+}
+
+.boton-principal:hover {
+    background-color: #0056b3;
+}
+
+/* ==================================== */
+/* 3. Estilos Específicos de Evaluación */
+/* ==================================== */
+
+.pregunta-item {
+    text-align: left;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.pregunta-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.pregunta-item label {
+    display: block;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+.pregunta-item input[type="radio"] {
+    margin-right: 10px;
+}
+
+.resultado {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    border: 1px solid;
+}
+
+.titulo-prueba {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.menu-evaluaciones {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RETOPREPARATE - Acceso</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="contenedor-principal">
+
+        <div id="accesoView" class="acceso-pin">
+            <h1>RETO PREPÁRATE</h1>
+            <p>Ingresa el PIN para continuar</p>
+
+            <form onsubmit="validarPin(); return false;"> 
+                <input type="number" id="pinInput" placeholder="Ingrese PIN(1234)" required>
+                
+                <p id="mensajeError" style="display: none;"></p>
+
+                <button type="submit" class="boton-principal">Entrar</button>
+            </form>
+        </div>
+
+        <div id="menuView" style="display: none;">
+            <h1>Elige una prueba para comenzar</h1>
+            <div class="menu-evaluaciones">
+                <a href="prueba_matematicas.html" class="boton-principal">Prueba de Matemáticas</a>
+                <a href="prueba_fisica.html" class="boton-principal">Prueba de Física</a>
+                <a href="prueba_quimica.html" class="boton-principal">Prueba de Química</a>
+                <a href="prueba_lenguaje.html" class="boton-principal">Prueba de Lenguaje</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

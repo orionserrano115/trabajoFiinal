@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba de Física</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="contenedor-principal">
+        <h1 class="titulo-prueba">Prueba de Física</h1>
+
+        <form id="pruebaForm">
+            
+            <div class="pregunta-item">
+                <p>1. ¿Cuál es la unidad de fuerza en el Sistema Internacional?</p>
+                <label><input type="radio" name="pregunta1" value="newton"> Newton</label>
+                <label><input type="radio" name="pregunta1" value="joule"> Joule</label>
+                <label><input type="radio" name="pregunta1" value="watt"> Watt</label>
+            </div>
+
+            <div class="pregunta-item">
+                <p>2. ¿Qué ley establece que la aceleración es directamente proporcional a la fuerza aplicada?</p>
+                <label><input type="radio" name="pregunta2" value="primera_ley"> Primera Ley de Newton</label>
+                <label><input type="radio" name="pregunta2" value="segunda_ley"> Segunda Ley de Newton</label>
+                <label><input type="radio" name="pregunta2" value="tercera_ley"> Tercera Ley de Newton</label>
+            </div>
+
+            <div class="pregunta-item">
+                <p>3. ¿Cuál es la aceleración debida a la gravedad en la Tierra (aproximada)?</p>
+                <label><input type="radio" name="pregunta3" value="9.8"> 9.8 m/s²</label>
+                <label><input type="radio" name="pregunta3" value="8.9"> 8.9 m/s²</label>
+                <label><input type="radio" name="pregunta3" value="10.5"> 10.5 m/s²</label>
+            </div>
+
+            <div class="pregunta-item">
+                <p>4. ¿Qué cantidad física se mide en vatios (W)?</p>
+                <label><input type="radio" name="pregunta4" value="potencia"> Potencia</label>
+                <label><input type="radio" name="pregunta4" value="trabajo"> Trabajo</label>
+                <label><input type="radio" name="pregunta4" value="energía"> Energía</label>
+            </div>
+
+            <div class="pregunta-item">
+                <p>5. ¿Cuál es la fórmula de la velocidad promedio?</p>
+                <label><input type="radio" name="pregunta5" value="distancia / tiempo"> Distancia / Tiempo</label>
+                <label><input type="radio" name="pregunta5" value="tiempo / distancia"> Tiempo / Distancia</label>
+                <label><input type="radio" name="pregunta5" value="masa * aceleración"> Masa * Aceleración</label>
+            </div>
+
+            <button type="button" class="boton-principal" onclick="calificarPrueba(respuestasFisica)">Calificar</button>
+
+            <p id="resultadoCalificacion" class="resultado" style="display: none;"></p>
+        </form>
+
+        <a href="index.html" class="boton-principal" style="margin-top: 20px;">Volver al Menú</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

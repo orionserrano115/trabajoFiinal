@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba de Química</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="contenedor-principal">
+        <h1 class="titulo-prueba">Prueba de Química</h1>
+
+        <form id="pruebaForm">
+            
+            <div class="pregunta-item">
+                <p>1. ¿Cuál es el símbolo químico del oxígeno?</p>
+                <label><input type="radio" name="pregunta1" value="o"> O</label>
+                <label><input type="radio" name="pregunta1" value="oX"> Ox</label>
+                <label><input type="radio" name="pregunta1" value="oG"> Og</label>
+            </div>
+
+            <div class="pregunta-item">
+                <p>2. ¿Cuál es el número atómico del hidrógeno?</p>
+                <label><input type="radio" name="pregunta2" value="1"> 1</label>
+                <label><input type="radio" name="pregunta2" value="2"> 2</label>
+                <label><input type="radio" name="pregunta2" value="3"> 3</label>
+            </div>
+
+            <div class="pregunta-item">
+                <p>3. ¿Qué tipo de enlace se forma al compartir electrones?</p>
+                <label><input type="radio" name="pregunta3" value="covalente"> Covalente</label>
+                <label><input type="radio" name="pregunta3" value="iónico"> Iónico</label>
+                <label><input type="radio" name="pregunta3" value="metálico"> Metálico</label>
+            </div>
+
+            <div class="pregunta-item">
+                <p>4. ¿Cuál es la fórmula del agua?</p>
+                <label><input type="radio" name="pregunta4" value="H2O"> H₂O</label>
+                <label><input type="radio" name="pregunta4" value="HO2"> HO₂</label>
+                <label><input type="radio" name="pregunta4" value="O2H"> O₂H</label>
+            </div>
+
+            <div class="pregunta-item">
+                <p>5. ¿Qué es un ácido según la teoría de Brønsted-Lowry?</p>
+                <label><input type="radio" name="pregunta5" value="donador de protones"> Donador de protones</label>
+                <label><input type="radio" name="pregunta5" value="aceptor de protones"> Aceptor de protones</label>
+                <label><input type="radio" name="pregunta5" value="electrón libre"> Electrón libre</label>
+            </div>
+
+            <button type="button" class="boton-principal" onclick="calificarPrueba(respuestasQuimica)">Calificar</button>
+
+            <p id="resultadoCalificacion" class="resultado" style="display: none;"></p>
+        </form>
+
+        <a href="index.html" class="boton-principal" style="margin-top: 20px;">Volver al Menú</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
